@@ -1,0 +1,121 @@
+                                                   The Jenner System               19:06 Friday, December 18, 2026     1
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.DATA1      
+                                      Response Variable          y               
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+                                              Probability modeled is y='1'      
+
+                                        Ordered Value  y         Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      60
+                                                    2  0                      20
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                91.974                    66.658
+                                  SC                 94.356                    73.804
+                                  -2 Log L           89.974                    60.658
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     29.3160         2      <.0001
+                                   Score                23.4394         2      <.0001
+                                   Wald                 15.3783         2      0.0005
+
+                                        Analysis of Maximum Likelihood Estimates                 
+
+                       Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                       ---------  --------  --------  --------------  ---------------  ----------
+                       Intercept         1   -2.5213          0.9048           7.7655      0.0053
+                       a                 1    1.1210          0.6983           2.5770      0.1084
+                       m                 1    1.6225          0.4610          12.3851      0.0004
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  a                  3.068         0.781        12.058
+                                  m                  5.066         2.052        12.504
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      86.6  Somers' D     0.732
+                             Percent Discordant      13.4  Gamma         0.732
+                             Percent Tied             0.0  Tau-a         0.278
+                             Pairs                   1200  c             0.866
+
+
+                                                   The Jenner System               19:06 Friday, December 18, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: m                                                  
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1  15.41114  15.41114     15.91    0.0001
+                           Error                  78  75.54931   0.96858                    
+                           Corrected Total        79  90.96045                              
+
+                               Root MSE             0.98417    R-Square            0.1694
+                               Dependent Mean       2.30485    Adj R-Sq            0.1588
+                               Coeff Var           42.69966
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    1.86595   0.15561     11.99    <.0001
+                              a                 1    0.87781   0.22007      3.99    0.0001
+
+
+                                                   The Jenner System               19:06 Friday, December 18, 2026     3
+
+                                        Obs     _RMSE_    Intercept           a
+
+                                         1     0.98417      1.86595     0.87781
+                                         2     0.98417      0.02421    -0.02421
+                                         3     0.98417     -0.02421     0.04843
+
+
+                                                   The Jenner System               19:06 Friday, December 18, 2026     4
+
+      Obs    Effect          Estimate    p-value    95% CI lower    95% CI upper    _95% CI lower    _95% CI upper
+
+       1     cde=nde           3.0680    0.10843          .               .            0.78060          12.0579
+       2     nie               4.1546    0.00832          .               .            1.44258          11.9652
+       3     total effect     12.7461    0.00348          .               .            2.31086          70.3044
+
+
+                                                   The Jenner System               19:06 Friday, December 18, 2026     5
+
+                                         Obs    Effect                 Estimate
+
+                                          1     proportion mediated     0.82395
+
