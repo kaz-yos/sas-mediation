@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_macro_mediation_linear",
+  "source_file": "mediation.sas",
+  "source_blob_sha": "19fb3b83412f8ac68f56bd61a9fb394bc71ce341",
+  "source_commit": "4ac9545d9f9012eed3800bdf36cc7b2068f9d996",
+  "notes": "%mediation macro from mediation.sas, unmodified, followed by a caller: linear outcome and linear mediator, one confounder, 60 simulated rows; options obs=100 cap in autoexec"
+}

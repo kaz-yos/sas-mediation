@@ -1,0 +1,101 @@
+                                                   The Jenner System               19:03 Friday, December 18, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: y                                                  
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                  Analysis of Variance                       
+
+                                                       Sum of      Mean
+                           Source                 DF    Squares    Square   F Value    Pr > F
+                           ---------------  --------  ---------  --------  --------  --------
+                           Model                   3  122.20744  40.73581     51.72    <.0001
+                           Error                  56   44.10867   0.78765                    
+                           Corrected Total        59  166.31610                              
+
+                               Root MSE             0.88750    R-Square            0.7348
+                               Dependent Mean       5.07833    Adj R-Sq            0.7206
+                               Coeff Var           17.47621
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    1.09701   0.62306      1.76    0.0838
+                              a                 1    0.95609   0.25493      3.75    0.0004
+                              m                 1    0.95166   0.10968      8.68    <.0001
+                              c1                1    0.02123   0.01165      1.82    0.0738
+
+
+                                                   The Jenner System               19:03 Friday, December 18, 2026     2
+
+                                 Obs    Intercept           a           m           c1
+
+                                  1       1.09701     0.95609     0.95166     0.021227
+                                  2       0.38820    -0.04213    -0.00327    -0.006547
+                                  3      -0.04213     0.06499    -0.01175     0.000739
+                                  4      -0.00327    -0.01175     0.01203    -0.000397
+                                  5      -0.00655     0.00074    -0.00040     0.000136
+
+
+                                                   The Jenner System               19:03 Friday, December 18, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: m                                                  
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   2  18.65670   9.32835      8.12    0.0008
+                           Error                  57  65.47188   1.14863                    
+                           Corrected Total        59  84.12857                              
+
+                               Root MSE             1.07174    R-Square            0.2218
+                               Dependent Mean       2.50302    Adj R-Sq            0.1945
+                               Coeff Var           42.81787
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    0.27214   0.75154      0.36    0.7186
+                              a                 1    0.97652   0.27937      3.50    0.0009
+                              c1                1    0.03299   0.01337      2.47    0.0167
+
+
+                                                   The Jenner System               19:03 Friday, December 18, 2026     4
+
+                                       Obs    Intercept           a           c1
+
+                                        1       0.27214     0.97652     0.032990
+                                        2       0.56482    -0.06611    -0.009704
+                                        3      -0.06611     0.07805     0.000513
+                                        4      -0.00970     0.00051     0.000179
+
+
+                                                   The Jenner System               19:03 Friday, December 18, 2026     5
+
+   Obs   Effect         Estimate      s.e.      p-value   95% CI lower   95% CI upper   _95% CI lower   _95% CI upper
+
+    1    cde=nde         0.95609   0.25493   .000176563         .              .           0.45643         1.45576
+    2    nie             0.92932   0.28662   .001185810         .              .           0.36753         1.49110
+    3    total effect    1.88541   0.35242   8.80052E-8         .              .           1.19467         2.57615
+
+
+                                                   The Jenner System               19:03 Friday, December 18, 2026     6
+
+                                         Obs    Effect                 Estimate
+
+                                          1     proportion mediated     0.49290
+

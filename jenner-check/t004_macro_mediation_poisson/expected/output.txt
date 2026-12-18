@@ -1,0 +1,112 @@
+                                                   The Jenner System               19:07 Friday, December 18, 2026     1
+
+                                                  The GENMOD Procedure
+                                                   Model Information       
+
+                                             Item                     Value
+                                             ------------------  ----------
+                                             Data Set            WORK.DATA1
+                                             Distribution           Poisson
+                                             Link Function              Log
+                                             Dependent Variable           y
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                 Parameter Information
+
+                                                 Parameter  Effect   
+                                                 ---------  ---------
+                                                 Prm1       Intercept
+                                                 Prm2       a        
+                                                 Prm3       m        
+
+                                   Analysis Of Maximum Likelihood Parameter Estimates                               
+
+                                                             Wald 95% Confidence Limits
+    Parameter                  DF  Estimate  Standard Error         Lower         Upper  Wald Chi-Square  Pr > ChiSq
+    ---------  --------  --------  --------  --------------  ------------  ------------  ---------------  ----------
+    Intercept                   1   -0.9796          0.3353       -1.6368       -0.3224             8.53      0.0035
+    a                           1    0.1888          0.2906       -0.3808        0.7583             0.42      0.5159
+    m                           1    0.2387          0.1293       -0.0147        0.4921             3.41      0.0649
+    Scale                       0    1.0000          0.0000        1.0000        1.0000                             
+
+                                       Note: The scale parameter was held fixed.
+
+                                         Criteria For Assessing Goodness Of Fit        
+
+                                 Criterion                       DF     Value  Value/DF
+                                 ------------------------  --------  --------  --------
+                                 Deviance                        77   28.7436    0.3733
+                                 Scaled Deviance                 77   28.7436    0.3733
+                                 Pearson Chi-Square              77   18.9093    0.2456
+                                 Scaled Pearson X2               77   18.9093    0.2456
+                                 Log Likelihood                      -74.3718          
+                                 Full Log Likelihood                 -74.3718          
+                                 AIC (smaller is better)             154.7436          
+                                 AICC (smaller is better)            155.0594          
+                                 BIC (smaller is better)             161.8897          
+
+                                              Estimated Covariance Matrix       
+
+                                                      Prm1       Prm2       Prm3
+                                       --------  ---------  ---------  ---------
+                                       Prm1       0.112443  -0.009086  -0.034396
+                                       Prm2      -0.009086   0.084442  -0.015834
+                                       Prm3      -0.034396  -0.015834   0.016716
+
+                                                   The Jenner System               19:07 Friday, December 18, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: m                                                  
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1  15.41114  15.41114     15.91    0.0001
+                           Error                  78  75.54931   0.96858                    
+                           Corrected Total        79  90.96045                              
+
+                               Root MSE             0.98417    R-Square            0.1694
+                               Dependent Mean       2.30485    Adj R-Sq            0.1588
+                               Coeff Var           42.69966
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    1.86595   0.15561     11.99    <.0001
+                              a                 1    0.87781   0.22007      3.99    0.0001
+
+
+                                                   The Jenner System               19:07 Friday, December 18, 2026     3
+
+                                        Obs     _RMSE_    Intercept           a
+
+                                         1     0.98417      1.86595     0.87781
+                                         2     0.98417      0.02421    -0.02421
+                                         3     0.98417     -0.02421     0.04843
+
+
+                                                   The Jenner System               19:07 Friday, December 18, 2026     4
+
+      Obs    Effect          Estimate    p-value    95% CI lower    95% CI upper    _95% CI lower    _95% CI upper
+
+       1     cde=nde          1.20776    0.51594          .               .            0.68333          2.13470
+       2     nie              1.23309    0.09385          .               .            0.96503          1.57561
+       3     total effect     1.48929    0.13849          .               .            0.87927          2.52252
+
+
+                                                   The Jenner System               19:07 Friday, December 18, 2026     5
+
+                                         Obs    Effect                 Estimate
+
+                                          1     proportion mediated     0.57537
+

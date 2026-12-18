@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-12-18T19:07:22.410724Z",
+  "_captured_run_id": "r_f8f3b4afe26e40cda54eed96fe6ae2ba",
+  "status": "ok",
+  "log_contains": [
+    "NOTE: The data set WORK.MED has 80 observations and 5 variables.",
+    "NOTE: The data set WORK.OUT1 has 4 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ]
+}
